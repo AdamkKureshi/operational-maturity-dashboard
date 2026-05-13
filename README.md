@@ -230,7 +230,7 @@ to simulate a structured transformation initiative.
 
 ## Recommendations Engine
 
-![Recommendations Engine](assets/screenshots/recommendations.png)
+![Recommendations Engine](assets/screenshots/recommendations_section.png)
 
 ---
 
