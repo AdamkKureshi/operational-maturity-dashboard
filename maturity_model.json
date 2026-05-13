@@ -1,0 +1,103 @@
+{
+  "recommendation_threshold": 60,
+  "stages": [
+    {
+      "name": "Chaotic",
+      "min": 0,
+      "max": 20,
+      "description": "Operations are highly informal, reactive, and dependent on individuals rather than systems."
+    },
+    {
+      "name": "Reactive",
+      "min": 21,
+      "max": 40,
+      "description": "Some processes exist, but teams mostly respond to issues after they emerge."
+    },
+    {
+      "name": "Semi-Structured",
+      "min": 41,
+      "max": 60,
+      "description": "Basic workflows and tracking practices exist, but consistency and visibility remain limited."
+    },
+    {
+      "name": "Emerging Systems",
+      "min": 61,
+      "max": 80,
+      "description": "Operations are increasingly standardized, visible, and supported by repeatable systems."
+    },
+    {
+      "name": "Operationally Mature",
+      "min": 81,
+      "max": 100,
+      "description": "The organization has strong governance, process discipline, analytics, automation, and institutional learning."
+    }
+  ],
+  "domains": [
+    {
+      "id": "governance",
+      "name": "Governance & Decision-Making",
+      "description": "Assesses clarity of authority, escalation, accountability, and management oversight.",
+      "recommendation": "Clarify decision rights, escalation routes, approval thresholds, and governance meeting rhythms.",
+      "questions": [
+        {"id": "g1", "text": "Decision-making roles are clearly defined."},
+        {"id": "g2", "text": "Escalation routes are documented and followed."},
+        {"id": "g3", "text": "Leadership reviews operational performance regularly."}
+      ]
+    },
+    {
+      "id": "process",
+      "name": "Process Standardization",
+      "description": "Assesses whether workflows are repeatable, documented, and consistently followed.",
+      "recommendation": "Document core workflows, define standard operating procedures, and reduce ad hoc execution.",
+      "questions": [
+        {"id": "p1", "text": "Core workflows are documented."},
+        {"id": "p2", "text": "Teams follow standardized processes."},
+        {"id": "p3", "text": "Operational handoffs are clear and consistent."}
+      ]
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics & Performance Visibility",
+      "description": "Assesses KPI use, dashboard visibility, reporting discipline, and data-informed management.",
+      "recommendation": "Define core KPIs, establish performance dashboards, and introduce routine data review cycles.",
+      "questions": [
+        {"id": "a1", "text": "Relevant KPIs are defined and tracked."},
+        {"id": "a2", "text": "Managers have timely visibility on performance."},
+        {"id": "a3", "text": "Data is used to guide operational decisions."}
+      ]
+    },
+    {
+      "id": "automation",
+      "name": "Automation & Digital Enablement",
+      "description": "Assesses the extent to which digital tools reduce manual coordination and repetitive work.",
+      "recommendation": "Identify repetitive manual tasks and introduce lightweight automation or workflow tools.",
+      "questions": [
+        {"id": "au1", "text": "Manual tracking is minimized through digital systems."},
+        {"id": "au2", "text": "Routine notifications or follow-ups are automated."},
+        {"id": "au3", "text": "Digital tools are integrated into daily operations."}
+      ]
+    },
+    {
+      "id": "documentation",
+      "name": "Documentation & Knowledge Management",
+      "description": "Assesses whether institutional knowledge is captured, accessible, and maintained.",
+      "recommendation": "Create a structured knowledge base with SOPs, templates, lessons learned, and version control.",
+      "questions": [
+        {"id": "d1", "text": "Important procedures are documented."},
+        {"id": "d2", "text": "Teams can access updated guidance and templates."},
+        {"id": "d3", "text": "Lessons learned are captured after major activities."}
+      ]
+    },
+    {
+      "id": "dependency",
+      "name": "Workforce Dependency & Resilience",
+      "description": "Assesses whether operations rely excessively on a few key individuals.",
+      "recommendation": "Reduce key-person dependency through role clarity, cross-training, delegation, and backup ownership.",
+      "questions": [
+        {"id": "w1", "text": "Work can continue if one key individual is unavailable."},
+        {"id": "w2", "text": "Responsibilities are distributed across the team."},
+        {"id": "w3", "text": "Backup owners exist for critical tasks."}
+      ]
+    }
+  ]
+}
