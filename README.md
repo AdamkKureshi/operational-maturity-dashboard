@@ -212,11 +212,11 @@ These documents demonstrate the process of translating an organizational problem
 |---|---|
 | [Project Portfolio](docs/00_Project_Portfolio.md) | Overall project context and portfolio positioning |
 | [Project Charter](docs/01_Project_Charter.md) | Project objectives, scope, and direction |
-| [Business Requirements](docs/02_Business_Requirements.md) | Business needs and expected outcomes |
+| [Business Requirements (BRD Lite)](docs/02_BRD_Lite.md) | Business needs and expected outcomes |
 | [Functional Requirements](docs/03_Functional_Requirements.md) | Application functionality and system requirements |
 | [Scope Matrix](docs/04_Scope_Matrix.md) | Project boundaries and scope definition |
 | [MoSCoW Prioritization](docs/05_MoSCoW_Prioritization.md) | Feature prioritization and development trade-offs |
-| [AS-IS vs TO-BE](docs/06_ASIS_vs_TOBE.md) | Current and proposed operational states |
+| [AS-IS vs TO-BE](docs/06_ASIS_TOBE.md) | Current and proposed operational states |
 | [Process Flow](docs/07_Process_Flow.md) | System and assessment workflow |
 | [Data Model](docs/08_Data_Model.md) | Data structure and relationships |
 | [Risk Register](docs/09_Risk_Register.md) | Potential project risks and considerations |
