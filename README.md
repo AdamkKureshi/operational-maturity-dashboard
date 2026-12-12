@@ -4,7 +4,9 @@
 
 A sector-general, research-informed decision-support prototype for exploring how organisational capability profiles, resource constraints and intervention choices affect **hypothetical** digital transformation readiness. It extends the original Operational Maturity Assessment Dashboard rather than replacing it.
 
-**Release branch:** `p01-release` is the dedicated P01 version of the [original repository](https://github.com/AdamkKureshi/operational-maturity-dashboard). The [existing operational dashboard demo](https://operational-maturity-dashboard.streamlit.app/) remains the original application, separate from P01. The P01 hosted demo link will be added after deployment is verified.
+**Live P01 demo:** [Digital Transformation Readiness Simulator](https://operational-maturity-dashboard-r7hnetxjmgxsxmk6jnnbrz.streamlit.app/) — public deployment verified 13 December 2026.
+
+**Release branch:** [`p01-release`](https://github.com/AdamkKureshi/operational-maturity-dashboard/tree/p01-release) is the dedicated P01 version of the original repository. The [existing operational dashboard demo](https://operational-maturity-dashboard.streamlit.app/) remains the original application, separate from P01.
 
 ## Research problem and question
 

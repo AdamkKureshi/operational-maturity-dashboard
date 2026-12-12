@@ -1,6 +1,6 @@
 # P01 local release verification
 
-**Candidate:** v0.1.0-rc.2 · model v0.1 · export schema v1.0. Publication and cloud deployment have not been performed.
+**Local verification baseline:** v0.1.0-rc.2 · model v0.1 · export schema v1.0. The local candidate checks below preceded the separate public release; see the hosted verification section for current publication and deployment status.
 
 ## Scope and evidence
 
@@ -45,4 +45,12 @@ The fifth tab and contextual explanations address the owner's request for explic
 
 The full regression suite passed with **87 passed, 0 failed (12.33 s)**. Actual browser verification was repeated on loopback, including all original tabs, budget constraints, sensitivity, JSON/ZIP/CSV downloads and replay of the downloaded 17-run example. The methodology overview, weight table, both datasets and formula/reference example were captured and visually reviewed; the full screenshot collection now contains 16 images.
 
-See [in-app transparency](in_app_transparency.md). The revised candidate remains local and unpublished.
+See [in-app transparency](in_app_transparency.md). At this stage the revised candidate remained local and unpublished.
+
+## Public release and hosted verification — 13 December 2026
+
+P01 v0.1.0 was published as the separate [p01-release branch](https://github.com/AdamkKureshi/operational-maturity-dashboard/tree/p01-release) with an MIT licence and a public demonstration privacy notice. The original repository main was not merged or modified.
+
+The owner created the separate [P01 Streamlit application](https://operational-maturity-dashboard-r7hnetxjmgxsxmk6jnnbrz.streamlit.app/). Public browser verification confirmed all five tabs, original assessment preview (50.0/100), balanced synthetic healthcare portfolio (45.00 to 56.67; budget 60), strategic weighting ranking reversal (technology-first 65.10), methodology disclosures, and research export. The hosted JSON was downloaded and successfully replayed locally: 17 runs matched embedded model v0.1 assumptions. The original [Operational Maturity Assessment Dashboard](https://operational-maturity-dashboard.streamlit.app/) was separately awakened and confirmed to display its original title, assessment and 50.0/100 reference result.
+
+The pre-publication full regression suite passed 87 tests and dependency checks. Hosted verification confirms the demonstrated workflow, not empirical validation, participant research or predictive accuracy.
