@@ -1,0 +1,699 @@
+{
+  "payload": {
+    "catalogue": [
+      {
+        "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+        "cost": 20,
+        "description": "Clarify accountability and decision processes.",
+        "duration_months": 3,
+        "effects": {
+          "analytics": 0,
+          "automation": 0,
+          "dependency": 2,
+          "documentation": 0,
+          "governance": 18,
+          "process": 4
+        },
+        "id": "I01",
+        "name": "Governance and leadership development",
+        "prerequisites": [],
+        "version": "0.1"
+      },
+      {
+        "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+        "cost": 25,
+        "description": "Standardise organisational workflows.",
+        "duration_months": 4,
+        "effects": {
+          "analytics": 0,
+          "automation": 0,
+          "dependency": 0,
+          "documentation": 5,
+          "governance": 0,
+          "process": 20
+        },
+        "id": "I02",
+        "name": "Process redesign",
+        "prerequisites": [],
+        "version": "0.1"
+      },
+      {
+        "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+        "cost": 22,
+        "description": "Develop reporting and data governance routines.",
+        "duration_months": 3,
+        "effects": {
+          "analytics": 18,
+          "automation": 0,
+          "dependency": 0,
+          "documentation": 0,
+          "governance": 5,
+          "process": 0
+        },
+        "id": "I03",
+        "name": "Data governance and reporting",
+        "prerequisites": [],
+        "version": "0.1"
+      },
+      {
+        "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+        "cost": 35,
+        "description": "Improve digitally enabled workflow infrastructure.",
+        "duration_months": 5,
+        "effects": {
+          "analytics": 10,
+          "automation": 25,
+          "dependency": 0,
+          "documentation": 0,
+          "governance": 0,
+          "process": 0
+        },
+        "id": "I04",
+        "name": "Digital workflow infrastructure",
+        "prerequisites": [],
+        "version": "0.1"
+      },
+      {
+        "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+        "cost": 18,
+        "description": "Improve accessible organisational guidance and knowledge.",
+        "duration_months": 2,
+        "effects": {
+          "analytics": 0,
+          "automation": 0,
+          "dependency": 5,
+          "documentation": 18,
+          "governance": 0,
+          "process": 0
+        },
+        "id": "I05",
+        "name": "Knowledge management system",
+        "prerequisites": [],
+        "version": "0.1"
+      },
+      {
+        "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+        "cost": 20,
+        "description": "Develop workforce capabilities supporting continuity and digital practices.",
+        "duration_months": 3,
+        "effects": {
+          "analytics": 0,
+          "automation": 5,
+          "dependency": 15,
+          "documentation": 0,
+          "governance": 0,
+          "process": 0
+        },
+        "id": "I06",
+        "name": "Workforce training",
+        "prerequisites": [],
+        "version": "0.1"
+      },
+      {
+        "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+        "cost": 15,
+        "description": "Reduce dependence on individual staff.",
+        "duration_months": 2,
+        "effects": {
+          "analytics": 0,
+          "automation": 0,
+          "dependency": 16,
+          "documentation": 5,
+          "governance": 0,
+          "process": 0
+        },
+        "id": "I07",
+        "name": "Cross-training and succession planning",
+        "prerequisites": [],
+        "version": "0.1"
+      },
+      {
+        "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+        "cost": 30,
+        "description": "Automate redesigned workflows.",
+        "duration_months": 3,
+        "effects": {
+          "analytics": 0,
+          "automation": 20,
+          "dependency": 0,
+          "documentation": 0,
+          "governance": 0,
+          "process": 12
+        },
+        "id": "I08",
+        "name": "Workflow automation",
+        "prerequisites": [
+          "I02"
+        ],
+        "version": "0.1"
+      }
+    ],
+    "model_version": "0.1",
+    "provenance": {
+      "cost_unit": "hypothetical budget units",
+      "data_origin": "synthetic_hypothetical",
+      "effect_unit": "capability score points",
+      "interpretation": "Deterministic illustrative simulation; no empirical calibration or forecast.",
+      "profile_id": "regulated_healthcare"
+    },
+    "runs": [
+      {
+        "analysis": "simulation",
+        "inputs": {
+          "baseline_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "budget": 60.0,
+          "effectiveness_multipliers": {
+            "I01": 1.0,
+            "I02": 1.0,
+            "I07": 1.0
+          },
+          "selected_interventions": [
+            "I01",
+            "I02",
+            "I07"
+          ],
+          "weights": {
+            "analytics": 0.16666666666666666,
+            "automation": 0.16666666666666666,
+            "dependency": 0.16666666666666666,
+            "documentation": 0.16666666666666666,
+            "governance": 0.16666666666666666,
+            "process": 0.16666666666666666
+          }
+        },
+        "outputs": {
+          "baseline_rci": 45.0,
+          "budget_utilisation": 100.0,
+          "constraint_violations": [],
+          "domain_score_changes": {
+            "analytics": 0.0,
+            "automation": 0.0,
+            "dependency": 18.0,
+            "documentation": 10.0,
+            "governance": 18.0,
+            "process": 24.0
+          },
+          "feasible": true,
+          "gain_per_budget_unit": 0.1944444444444444,
+          "minimum_domain_score": 40.0,
+          "rci_change": 11.666666666666664,
+          "remaining_budget": 0.0,
+          "simulated_rci": 56.666666666666664,
+          "simulated_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 58.0,
+            "documentation": 55.0,
+            "governance": 68.0,
+            "process": 59.0
+          },
+          "total_cost": 60.0
+        },
+        "parameters": {},
+        "portfolio": "Current simulator selection",
+        "run_id": "S001"
+      },
+      {
+        "analysis": "comparison",
+        "inputs": {
+          "baseline_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "budget": 60.0,
+          "effectiveness_multipliers": {
+            "I03": 1.0,
+            "I04": 1.0
+          },
+          "selected_interventions": [
+            "I03",
+            "I04"
+          ],
+          "weights": {
+            "analytics": 0.16666666666666666,
+            "automation": 0.16666666666666666,
+            "dependency": 0.16666666666666666,
+            "documentation": 0.16666666666666666,
+            "governance": 0.16666666666666666,
+            "process": 0.16666666666666666
+          }
+        },
+        "outputs": {
+          "baseline_rci": 45.0,
+          "budget_utilisation": 95.0,
+          "constraint_violations": [],
+          "domain_score_changes": {
+            "analytics": 28.0,
+            "automation": 25.0,
+            "dependency": 0.0,
+            "documentation": 0.0,
+            "governance": 5.0,
+            "process": 0.0
+          },
+          "feasible": true,
+          "gain_per_budget_unit": 0.16959064327485376,
+          "minimum_domain_score": 35.0,
+          "rci_change": 9.666666666666664,
+          "remaining_budget": 3.0,
+          "simulated_rci": 54.666666666666664,
+          "simulated_scores": {
+            "analytics": 68.0,
+            "automation": 85.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 55.0,
+            "process": 35.0
+          },
+          "total_cost": 57.0
+        },
+        "parameters": {},
+        "portfolio": "Technology-first",
+        "run_id": "C001"
+      },
+      {
+        "analysis": "comparison",
+        "inputs": {
+          "baseline_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "budget": 60.0,
+          "effectiveness_multipliers": {
+            "I05": 1.0,
+            "I06": 1.0,
+            "I07": 1.0
+          },
+          "selected_interventions": [
+            "I05",
+            "I06",
+            "I07"
+          ],
+          "weights": {
+            "analytics": 0.16666666666666666,
+            "automation": 0.16666666666666666,
+            "dependency": 0.16666666666666666,
+            "documentation": 0.16666666666666666,
+            "governance": 0.16666666666666666,
+            "process": 0.16666666666666666
+          }
+        },
+        "outputs": {
+          "baseline_rci": 45.0,
+          "budget_utilisation": 88.33333333333333,
+          "constraint_violations": [],
+          "domain_score_changes": {
+            "analytics": 0.0,
+            "automation": 5.0,
+            "dependency": 36.0,
+            "documentation": 23.0,
+            "governance": 0.0,
+            "process": 0.0
+          },
+          "feasible": true,
+          "gain_per_budget_unit": 0.20125786163522008,
+          "minimum_domain_score": 35.0,
+          "rci_change": 10.666666666666664,
+          "remaining_budget": 7.0,
+          "simulated_rci": 55.666666666666664,
+          "simulated_scores": {
+            "analytics": 40.0,
+            "automation": 65.0,
+            "dependency": 76.0,
+            "documentation": 68.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "total_cost": 53.0
+        },
+        "parameters": {},
+        "portfolio": "People-first",
+        "run_id": "C002"
+      },
+      {
+        "analysis": "comparison",
+        "inputs": {
+          "baseline_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "budget": 60.0,
+          "effectiveness_multipliers": {
+            "I02": 1.0,
+            "I08": 1.0
+          },
+          "selected_interventions": [
+            "I02",
+            "I08"
+          ],
+          "weights": {
+            "analytics": 0.16666666666666666,
+            "automation": 0.16666666666666666,
+            "dependency": 0.16666666666666666,
+            "documentation": 0.16666666666666666,
+            "governance": 0.16666666666666666,
+            "process": 0.16666666666666666
+          }
+        },
+        "outputs": {
+          "baseline_rci": 45.0,
+          "budget_utilisation": 91.66666666666666,
+          "constraint_violations": [],
+          "domain_score_changes": {
+            "analytics": 0.0,
+            "automation": 20.0,
+            "dependency": 0.0,
+            "documentation": 5.0,
+            "governance": 0.0,
+            "process": 32.0
+          },
+          "feasible": true,
+          "gain_per_budget_unit": 0.1727272727272726,
+          "minimum_domain_score": 40.0,
+          "rci_change": 9.499999999999993,
+          "remaining_budget": 5.0,
+          "simulated_rci": 54.49999999999999,
+          "simulated_scores": {
+            "analytics": 40.0,
+            "automation": 80.0,
+            "dependency": 40.0,
+            "documentation": 50.0,
+            "governance": 50.0,
+            "process": 67.0
+          },
+          "total_cost": 55.0
+        },
+        "parameters": {},
+        "portfolio": "Process-first",
+        "run_id": "C003"
+      },
+      {
+        "analysis": "comparison",
+        "inputs": {
+          "baseline_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "budget": 60.0,
+          "effectiveness_multipliers": {
+            "I01": 1.0,
+            "I02": 1.0,
+            "I07": 1.0
+          },
+          "selected_interventions": [
+            "I01",
+            "I02",
+            "I07"
+          ],
+          "weights": {
+            "analytics": 0.16666666666666666,
+            "automation": 0.16666666666666666,
+            "dependency": 0.16666666666666666,
+            "documentation": 0.16666666666666666,
+            "governance": 0.16666666666666666,
+            "process": 0.16666666666666666
+          }
+        },
+        "outputs": {
+          "baseline_rci": 45.0,
+          "budget_utilisation": 100.0,
+          "constraint_violations": [],
+          "domain_score_changes": {
+            "analytics": 0.0,
+            "automation": 0.0,
+            "dependency": 18.0,
+            "documentation": 10.0,
+            "governance": 18.0,
+            "process": 24.0
+          },
+          "feasible": true,
+          "gain_per_budget_unit": 0.1944444444444444,
+          "minimum_domain_score": 40.0,
+          "rci_change": 11.666666666666664,
+          "remaining_budget": 0.0,
+          "simulated_rci": 56.666666666666664,
+          "simulated_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 58.0,
+            "documentation": 55.0,
+            "governance": 68.0,
+            "process": 59.0
+          },
+          "total_cost": 60.0
+        },
+        "parameters": {},
+        "portfolio": "Balanced",
+        "run_id": "C004"
+      },
+      {
+        "analysis": "effectiveness",
+        "inputs": {
+          "baseline_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "budget": 60.0,
+          "effectiveness_multipliers": {
+            "I01": 0.75,
+            "I02": 0.75,
+            "I07": 0.75
+          },
+          "selected_interventions": [
+            "I01",
+            "I02",
+            "I07"
+          ],
+          "weights": {
+            "analytics": 0.16666666666666666,
+            "automation": 0.16666666666666666,
+            "dependency": 0.16666666666666666,
+            "documentation": 0.16666666666666666,
+            "governance": 0.16666666666666666,
+            "process": 0.16666666666666666
+          }
+        },
+        "outputs": {
+          "baseline_rci": 45.0,
+          "budget_utilisation": 100.0,
+          "constraint_violations": [],
+          "domain_score_changes": {
+            "analytics": 0.0,
+            "automation": 0.0,
+            "dependency": 13.5,
+            "documentation": 7.5,
+            "governance": 13.5,
+            "process": 18.0
+          },
+          "feasible": true,
+          "gain_per_budget_unit": 0.14583333333333334,
+          "minimum_domain_score": 40.0,
+          "rci_change": 8.75,
+          "remaining_budget": 0.0,
+          "simulated_rci": 53.75,
+          "simulated_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 53.5,
+            "documentation": 52.5,
+            "governance": 63.5,
+            "process": 53.0
+          },
+          "total_cost": 60.0
+        },
+        "parameters": {
+          "intervention_id": null,
+          "multiplier": 0.75
+        },
+        "portfolio": "Balanced",
+        "run_id": "T001"
+      },
+      {
+        "analysis": "effectiveness",
+        "inputs": {
+          "baseline_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "budget": 60.0,
+          "effectiveness_multipliers": {
+            "I01": 1.0,
+            "I02": 1.0,
+            "I07": 1.0
+          },
+          "selected_interventions": [
+            "I01",
+            "I02",
+            "I07"
+          ],
+          "weights": {
+            "analytics": 0.16666666666666666,
+            "automation": 0.16666666666666666,
+            "dependency": 0.16666666666666666,
+            "documentation": 0.16666666666666666,
+            "governance": 0.16666666666666666,
+            "process": 0.16666666666666666
+          }
+        },
+        "outputs": {
+          "baseline_rci": 45.0,
+          "budget_utilisation": 100.0,
+          "constraint_violations": [],
+          "domain_score_changes": {
+            "analytics": 0.0,
+            "automation": 0.0,
+            "dependency": 18.0,
+            "documentation": 10.0,
+            "governance": 18.0,
+            "process": 24.0
+          },
+          "feasible": true,
+          "gain_per_budget_unit": 0.1944444444444444,
+          "minimum_domain_score": 40.0,
+          "rci_change": 11.666666666666664,
+          "remaining_budget": 0.0,
+          "simulated_rci": 56.666666666666664,
+          "simulated_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 58.0,
+            "documentation": 55.0,
+            "governance": 68.0,
+            "process": 59.0
+          },
+          "total_cost": 60.0
+        },
+        "parameters": {
+          "intervention_id": null,
+          "multiplier": 1.0
+        },
+        "portfolio": "Balanced",
+        "run_id": "T002"
+      },
+      {
+        "analysis": "effectiveness",
+        "inputs": {
+          "baseline_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 40.0,
+            "documentation": 45.0,
+            "governance": 50.0,
+            "process": 35.0
+          },
+          "budget": 60.0,
+          "effectiveness_multipliers": {
+            "I01": 1.25,
+            "I02": 1.25,
+            "I07": 1.25
+          },
+          "selected_interventions": [
+            "I01",
+            "I02",
+            "I07"
+          ],
+          "weights": {
+            "analytics": 0.16666666666666666,
+            "automation": 0.16666666666666666,
+            "dependency": 0.16666666666666666,
+            "documentation": 0.16666666666666666,
+            "governance": 0.16666666666666666,
+            "process": 0.16666666666666666
+          }
+        },
+        "outputs": {
+          "baseline_rci": 45.0,
+          "budget_utilisation": 100.0,
+          "constraint_violations": [],
+          "domain_score_changes": {
+            "analytics": 0.0,
+            "automation": 0.0,
+            "dependency": 22.5,
+            "documentation": 12.5,
+            "governance": 22.5,
+            "process": 30.0
+          },
+          "feasible": true,
+          "gain_per_budget_unit": 0.24305555555555547,
+          "minimum_domain_score": 40.0,
+          "rci_change": 14.583333333333329,
+          "remaining_budget": 0.0,
+          "simulated_rci": 59.58333333333333,
+          "simulated_scores": {
+            "analytics": 40.0,
+            "automation": 60.0,
+            "dependency": 62.5,
+            "documentation": 57.5,
+            "governance": 72.5,
+            "process": 65.0
+          },
+          "total_cost": 60.0
+        },
+        "parameters": {
+          "intervention_id": null,
+          "multiplier": 1.25
+        },
+        "portfolio": "Balanced",
+        "run_id": "T003"
+      }
+    ],
+    "schema_version": "1.0",
+    "scope": {
+      "active_sensitivity": "Intervention effectiveness",
+      "comparison": "included",
+      "comparison_ranks": {
+        "Balanced": 1,
+        "People-first": 2,
+        "Process-first": 4,
+        "Technology-first": 3
+      },
+      "opportunity_differences": [
+        {
+          "alternative": "People-first",
+          "rci_difference": 1.0
+        },
+        {
+          "alternative": "Process-first",
+          "rci_difference": -0.1666666666666714
+        },
+        {
+          "alternative": "Balanced",
+          "rci_difference": 2.0
+        }
+      ],
+      "opportunity_reference": "Technology-first",
+      "sensitivity": "included"
+    }
+  },
+  "sha256": "f596177e5b279609aa749f33e0416f88e06b7701b501bfaa7b6904efbcc6b85c"
+}

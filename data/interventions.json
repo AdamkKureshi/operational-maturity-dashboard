@@ -1,0 +1,154 @@
+{
+  "version": "0.1",
+  "synthetic": true,
+  "cost_unit": "hypothetical budget units",
+  "effect_unit": "capability score points",
+  "interventions": [
+    {
+      "id": "I01",
+      "name": "Governance and leadership development",
+      "description": "Clarify accountability and decision processes.",
+      "cost": 20,
+      "duration_months": 3,
+      "effects": {
+        "governance": 18,
+        "process": 4,
+        "analytics": 0,
+        "automation": 0,
+        "documentation": 0,
+        "dependency": 2
+      },
+      "prerequisites": [],
+      "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+      "version": "0.1"
+    },
+    {
+      "id": "I02",
+      "name": "Process redesign",
+      "description": "Standardise organisational workflows.",
+      "cost": 25,
+      "duration_months": 4,
+      "effects": {
+        "governance": 0,
+        "process": 20,
+        "analytics": 0,
+        "automation": 0,
+        "documentation": 5,
+        "dependency": 0
+      },
+      "prerequisites": [],
+      "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+      "version": "0.1"
+    },
+    {
+      "id": "I03",
+      "name": "Data governance and reporting",
+      "description": "Develop reporting and data governance routines.",
+      "cost": 22,
+      "duration_months": 3,
+      "effects": {
+        "governance": 5,
+        "process": 0,
+        "analytics": 18,
+        "automation": 0,
+        "documentation": 0,
+        "dependency": 0
+      },
+      "prerequisites": [],
+      "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+      "version": "0.1"
+    },
+    {
+      "id": "I04",
+      "name": "Digital workflow infrastructure",
+      "description": "Improve digitally enabled workflow infrastructure.",
+      "cost": 35,
+      "duration_months": 5,
+      "effects": {
+        "governance": 0,
+        "process": 0,
+        "analytics": 10,
+        "automation": 25,
+        "documentation": 0,
+        "dependency": 0
+      },
+      "prerequisites": [],
+      "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+      "version": "0.1"
+    },
+    {
+      "id": "I05",
+      "name": "Knowledge management system",
+      "description": "Improve accessible organisational guidance and knowledge.",
+      "cost": 18,
+      "duration_months": 2,
+      "effects": {
+        "governance": 0,
+        "process": 0,
+        "analytics": 0,
+        "automation": 0,
+        "documentation": 18,
+        "dependency": 5
+      },
+      "prerequisites": [],
+      "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+      "version": "0.1"
+    },
+    {
+      "id": "I06",
+      "name": "Workforce training",
+      "description": "Develop workforce capabilities supporting continuity and digital practices.",
+      "cost": 20,
+      "duration_months": 3,
+      "effects": {
+        "governance": 0,
+        "process": 0,
+        "analytics": 0,
+        "automation": 5,
+        "documentation": 0,
+        "dependency": 15
+      },
+      "prerequisites": [],
+      "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+      "version": "0.1"
+    },
+    {
+      "id": "I07",
+      "name": "Cross-training and succession planning",
+      "description": "Reduce dependence on individual staff.",
+      "cost": 15,
+      "duration_months": 2,
+      "effects": {
+        "governance": 0,
+        "process": 0,
+        "analytics": 0,
+        "automation": 0,
+        "documentation": 5,
+        "dependency": 16
+      },
+      "prerequisites": [],
+      "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+      "version": "0.1"
+    },
+    {
+      "id": "I08",
+      "name": "Workflow automation",
+      "description": "Automate redesigned workflows.",
+      "cost": 30,
+      "duration_months": 3,
+      "effects": {
+        "governance": 0,
+        "process": 12,
+        "analytics": 0,
+        "automation": 20,
+        "documentation": 0,
+        "dependency": 0
+      },
+      "prerequisites": [
+        "I02"
+      ],
+      "assumption_source": "Stage 2 illustrative modelling assumption; not empirically calibrated",
+      "version": "0.1"
+    }
+  ]
+}

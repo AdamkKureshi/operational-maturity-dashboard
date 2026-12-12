@@ -1,0 +1,2 @@
+# Optional local browser visual QA only; not required for the application.
+websocket-client==1.8.0

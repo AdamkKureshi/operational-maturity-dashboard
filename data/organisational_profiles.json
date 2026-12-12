@@ -1,0 +1,62 @@
+{
+  "version": "0.1",
+  "synthetic": true,
+  "profiles": [
+    {
+      "id": "resource_constrained",
+      "name": "Resource-constrained organisation",
+      "description": "Low capability across domains; limited transformation resources.",
+      "synthetic": true,
+      "baseline_scores": {
+        "governance": 35,
+        "process": 25,
+        "analytics": 20,
+        "automation": 25,
+        "documentation": 35,
+        "dependency": 30
+      }
+    },
+    {
+      "id": "technology_rich",
+      "name": "Technology-rich, process-immature organisation",
+      "description": "High existing digital enablement and weak processes.",
+      "synthetic": true,
+      "baseline_scores": {
+        "governance": 45,
+        "process": 30,
+        "analytics": 60,
+        "automation": 85,
+        "documentation": 40,
+        "dependency": 45
+      }
+    },
+    {
+      "id": "capability_balanced",
+      "name": "Capability-balanced organisation",
+      "description": "Moderate capabilities across all six domains.",
+      "synthetic": true,
+      "baseline_scores": {
+        "governance": 55,
+        "process": 55,
+        "analytics": 55,
+        "automation": 55,
+        "documentation": 55,
+        "dependency": 55
+      }
+    },
+    {
+      "id": "regulated_healthcare",
+      "name": "Regulated healthcare organisation",
+      "description": "Fictional regional care provider with fragmented referral workflows; no patient data.",
+      "synthetic": true,
+      "baseline_scores": {
+        "governance": 50,
+        "process": 35,
+        "analytics": 40,
+        "automation": 60,
+        "documentation": 45,
+        "dependency": 40
+      }
+    }
+  ]
+}
